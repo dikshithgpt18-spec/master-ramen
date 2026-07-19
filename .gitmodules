@@ -1,0 +1,9 @@
+[submodule "Grocery"]
+	path = Grocery
+	url = https://github.com/solaxien/Grocery.git
+[submodule "Dairy"]
+	path = Dairy
+	url = https://github.com/Amitnaik003/Dairy_Service.git
+[submodule "Stationary"]
+	path = Stationary
+	url = https://github.com/Dikshith334/Stationary.git
